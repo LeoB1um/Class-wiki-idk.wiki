@@ -1,0 +1,1 @@
+This is the first section of my class notes for my systems fundamentals class at my college, yippee
