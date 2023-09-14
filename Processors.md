@@ -1,0 +1,6 @@
+This chapter went over what is on the motherboard. The motherboard is the skeleton of the computer. It is what everything is plugged into. In addition, the motherboard also handles the communication between parts. However, there is a maximum speed that the board can handle. This is determined by the chipset clock in your motherboard. The clock speed on your computer parts determines how many decisions in can make in a given time. To put it in perspective, it's like a manufacturing chain in a car company. One person does one thing to the part and it moves on to the next person. 
+
+This chapter also went in-depth into CPUs. The CPU is like the brain of your computer. It also uses the pipelines of data to make things more efficient. However, with high amounts of data comes a lot of heat and that heat needs to go somewhere. This is where cooling comes into play. Being able to move that heat away from the CPU increases the efficiency since more information can move through it since the CPU is no longer throttling the rate at which information can move through it. 
+
+
+I found this chapter to be very informative on the inner workings of computer parts on a very technical level. I like watching Linus Tech Tips and this chapter explains a lot of the terminology used in those videos. It was also interesting to understand what a bus was and why its size matters
