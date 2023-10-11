@@ -1,0 +1,7 @@
+1. How might someone use a task scheduler maliciously?
+
+To answer this question we first need to understand what a task scheduler is. A task scheduler is a program that schedules programs on your computer to be run at specific times, such as a pre-determined time (EX. 12/21/2023, 2 p.m.), it can also be run every time you start up your system. With this basic explanation, I think it is actually quite simple for Task Scheduler to be used maliciously. All it takes is a .exe or .bat file with a piece of malware attached to it for an entire system to be completely compromised. The more dangerous thing is that these tasks can be scheduled to run at any time, meaning they could be sitting on your system for months lying dormant without your knowledge meaning that months or even years of backups could be compromised. 
+
+2. How might the Event Viewer be useful when investigating a security incident?
+
+The Event Viewer is a bit like an all-seeing eye of god, except it's a computer program. This program allows us to see just about every action that has been taken on a system from when it's turned on. It also saves logs from previous sessions on the system which is extremely helpful in the case of an investigation. Once you get the logs it is possible to see where an attack originated from, what vector it used, and what time it happened. This will give you a ton of information needed to pinpoint a weakness and wether it was exploited from the inside or from the outside.
