@@ -1,3 +1,19 @@
-This lab was about figuring out how to read logs on Linux. We started with installing the apache2 module. This let us create our own local webpage. Then we created a quick batch script to access the page we made 5 times. I belive that this is a simulated DoS attack. From there we had to look through the logs of apache2 to see what happened on the backend with our batch file. The next thing we did was to access the logs via CURL. This let us see the logs and the timestamp that they were accessed in. The final command we used was GREP. THis let us see information about the system that was used to access our website as well as what browser. Finally we cleaned up the commands where the logs only told us the IP date and time of the user. As a challenge we were also tasked with finding a way to remove the "[" in our logs. I accomplised this by putting "\[" at the end of my command.
+1) What is bash, how is it used
 
-The lab was very direct and had an easy to follow path. The only thing I struggled with was finding the command that I was supposed to use somewhere in the middle of the lab. The command was there in the screenshot but not before the image. I was under the assumption that I was supposed to use the same command as last time, however it was not. This was caused by me not looking deep enough into the images and only using them as a refrence for what the output was supposed to look like. 
+Bash was made as a replacement for Borne. It is also the default shell for most Linux logins. It is generally used for automation. It can run commands in just a terminal line. This command can execute one bash command or an entire script in a .txt file. 
+
+2) What is curl, how is it used
+
+Curl(Client URL) is a tool that is used to transfer data over network protocols. It functions by specifying a URL as well as the data that is being sent and received over a web server. This command can let you transfer data to and from servers within a private or public network. It is great because you don't need to have a login to the website to get information from it.
+
+3) Where are apache2 logs and what do they record
+
+Apache2 logs are commonly located in /var/log/apache2 or /var/log/httpd. They record requests that have been handled by the Apache webserver. These logs contain requests from outside sources, responses made by the Apache servers, and internal actions made by the server. Those actions can include any emergency situations, critical conditions, and alerts made by the system.
+
+4) How can scripting (bash scripts) help analyze apache2 logs
+
+Computers generate a large amount of logs. This can be easily automated with bash scripts. Using these scripts you can efficiently look through thousands of logs to filter out everything you don't need. This can assist with finding errors or weaknesses in the system. This can also help you find evidence of attacks that have happened so you can understand what attack vector was used and patch that weakness. 
+
+5) What are some of the open-source Apache log analysis tools, introduce a few and discuss their features. 
+
+Some of the open-source Apache log analysis tools are Graylog, Sumo Logic, and, AWStats. These tools are used to make the large amount of information created by logs readable. They do this by creating GUIs that explain all of the incoming information. Greylog is unique because it is on your system. It manages all the logs coming to and from your system. Sumo Logic is unique because it is a cloud-based solution for log management. Finally, AWstats is unique because it only handles web output, and also seems to be advertising its GUI as being very user-friendly. 
